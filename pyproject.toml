@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kg-hybrid-rag"
+version = "1.0.0"
+description = "Hybrid path search (A*/MCTS/GA + LLM semantic guidance), small-sample calibration and contrastive evidence reranking for multi-hop KGQA"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7"]
+
+[project.scripts]
+hybridkgqa = "kgrag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

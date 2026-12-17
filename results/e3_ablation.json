@@ -1,0 +1,263 @@
+{
+ "full": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.922,
+    "f1": 0.9025561136113857,
+    "pattern1": 0.922,
+    "recall_k": 1.0,
+    "avg_expansions": 80.302,
+    "coverage": 1.0,
+    "error_among_answered": 0.076
+   },
+   "ntm_3hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8396793587174348,
+    "f1": 0.8022910653820609,
+    "pattern1": 0.8396793587174348,
+    "recall_k": 0.9478957915831663,
+    "avg_expansions": 100.05210420841684,
+    "coverage": 0.9899799599198397,
+    "error_among_answered": 0.12753036437246965
+   }
+  }
+ },
+ "w/o A*": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid_no_astar",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.93,
+    "f1": 0.9103546508865963,
+    "pattern1": 0.93,
+    "recall_k": 0.966,
+    "avg_expansions": 117.186,
+    "coverage": 0.986,
+    "error_among_answered": 0.056795131845841784
+   },
+   "ntm_3hop": {
+    "method": "hybrid_no_astar",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8617234468937875,
+    "f1": 0.8228291054777574,
+    "pattern1": 0.8617234468937875,
+    "recall_k": 0.8837675350701403,
+    "avg_expansions": 122.27655310621242,
+    "coverage": 0.9819639278557114,
+    "error_among_answered": 0.1
+   }
+  }
+ },
+ "w/o MCTS": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid_no_mcts",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.93,
+    "f1": 0.9145578254897708,
+    "pattern1": 0.93,
+    "recall_k": 1.0,
+    "avg_expansions": 60.606,
+    "coverage": 1.0,
+    "error_among_answered": 0.066
+   },
+   "ntm_3hop": {
+    "method": "hybrid_no_mcts",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8557114228456913,
+    "f1": 0.818599946824928,
+    "pattern1": 0.8557114228456913,
+    "recall_k": 0.9498997995991983,
+    "avg_expansions": 83.57515030060121,
+    "coverage": 0.9979959919839679,
+    "error_among_answered": 0.12048192771084337
+   }
+  }
+ },
+ "w/o GA": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid_no_ga",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.928,
+    "f1": 0.9081561136113855,
+    "pattern1": 0.928,
+    "recall_k": 1.0,
+    "avg_expansions": 64.552,
+    "coverage": 1.0,
+    "error_among_answered": 0.07
+   },
+   "ntm_3hop": {
+    "method": "hybrid_no_ga",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.7915831663326653,
+    "f1": 0.7588802255832672,
+    "pattern1": 0.7915831663326653,
+    "recall_k": 0.8977955911823647,
+    "avg_expansions": 83.86573146292585,
+    "coverage": 1.0,
+    "error_among_answered": 0.18036072144288579
+   }
+  }
+ },
+ "w/o 对比重排": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.924,
+    "f1": 0.9027395998499177,
+    "pattern1": 0.924,
+    "recall_k": 1.0,
+    "avg_expansions": 80.302,
+    "coverage": 1.0,
+    "error_among_answered": 0.074
+   },
+   "ntm_3hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8557114228456913,
+    "f1": 0.8156021909067429,
+    "pattern1": 0.8557114228456913,
+    "recall_k": 0.9478957915831663,
+    "avg_expansions": 100.05210420841684,
+    "coverage": 0.9879759519038076,
+    "error_among_answered": 0.11359026369168357
+   }
+  }
+ },
+ "w/o 校准": {
+  "tau": 0.5,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.934,
+    "f1": 0.8724320455226116,
+    "pattern1": 0.934,
+    "recall_k": 1.0,
+    "avg_expansions": 80.302,
+    "coverage": 0.916,
+    "error_among_answered": 0.03275109170305677
+   },
+   "ntm_3hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8517034068136272,
+    "f1": 0.8063225659251256,
+    "pattern1": 0.8517034068136272,
+    "recall_k": 0.9478957915831663,
+    "avg_expansions": 100.05210420841684,
+    "coverage": 0.9819639278557114,
+    "error_among_answered": 0.12040816326530612
+   }
+  }
+ },
+ "w/o 类型先验": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.924,
+    "f1": 0.9027395998499177,
+    "pattern1": 0.924,
+    "recall_k": 1.0,
+    "avg_expansions": 80.314,
+    "coverage": 1.0,
+    "error_among_answered": 0.074
+   },
+   "ntm_3hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8496993987975952,
+    "f1": 0.815306010840168,
+    "pattern1": 0.8496993987975952,
+    "recall_k": 0.9458917835671342,
+    "avg_expansions": 100.08416833667334,
+    "coverage": 1.0,
+    "error_among_answered": 0.1282565130260521
+   }
+  }
+ },
+ "w/o 结构先验": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.91,
+    "f1": 0.8930272028739764,
+    "pattern1": 0.91,
+    "recall_k": 0.998,
+    "avg_expansions": 79.808,
+    "coverage": 0.996,
+    "error_among_answered": 0.08032128514056225
+   },
+   "ntm_3hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8216432865731463,
+    "f1": 0.7807053427113183,
+    "pattern1": 0.8216432865731463,
+    "recall_k": 0.9178356713426854,
+    "avg_expansions": 99.91783567134269,
+    "coverage": 0.9879759519038076,
+    "error_among_answered": 0.12981744421906694
+   }
+  }
+ },
+ "多模式并集选择": {
+  "tau": 0.05,
+  "sets": {
+   "ntm_2hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 500,
+    "hits1": 0.922,
+    "f1": 0.790579954684983,
+    "pattern1": 0.922,
+    "recall_k": 1.0,
+    "avg_expansions": 80.302,
+    "coverage": 1.0,
+    "error_among_answered": 0.038
+   },
+   "ntm_3hop": {
+    "method": "hybrid",
+    "budget": 120,
+    "n": 499,
+    "hits1": 0.8396793587174348,
+    "f1": 0.7071121525383909,
+    "pattern1": 0.8396793587174348,
+    "recall_k": 0.9478957915831663,
+    "avg_expansions": 100.05210420841684,
+    "coverage": 0.9899799599198397,
+    "error_among_answered": 0.09716599190283401
+   }
+  }
+ }
+}

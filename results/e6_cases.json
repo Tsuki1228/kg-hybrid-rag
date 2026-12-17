@@ -1,0 +1,620 @@
+{
+ "guide_error_recovered": {
+  "qid": 12570,
+  "question": "The films that share writers with the film [The Grand Seduction] have been freed for years",
+  "topic": "The Grand Seduction",
+  "gold": [
+   "2003",
+   "2011",
+   "2013"
+  ],
+  "n_gold": 3,
+  "truth_pattern": [
+   "written_by",
+   "written_by",
+   "release_year"
+  ],
+  "lexical_top1": [
+   "written_by",
+   "release_year",
+   "written_by"
+  ],
+  "joint_top1": [
+   "written_by",
+   "written_by",
+   "release_year"
+  ],
+  "predicted": [
+   "2003",
+   "2011",
+   "2013"
+  ],
+  "n_pred": 3,
+  "f1": 1.0,
+  "tau": 0.05,
+  "candidates": [
+   {
+    "relseq": [
+     "written_by",
+     "written_by",
+     "release_year"
+    ],
+    "prob": 0.9868733835415763,
+    "score": 1.004594480913732,
+    "margin": 0.03544219474431132,
+    "sources": [
+     "astar",
+     "mcts",
+     "ga"
+    ],
+    "n_paths": 3,
+    "n_endpoints": 3,
+    "example_path": [
+     "The Grand Seduction",
+     "Ken Scott",
+     "Seducing Doctor Lewis",
+     "2003"
+    ],
+    "evidence": [
+     "(The Grand Seduction, written_by, Ken Scott)",
+     "(Ken Scott, written_by, Seducing Doctor Lewis)",
+     "(Seducing Doctor Lewis, release_year, 2003)"
+    ],
+    "guide_probs": [
+     0.9704078380609718,
+     0.3907517141639662,
+     0.49678449716178513
+    ]
+   },
+   {
+    "relseq": [
+     "written_by",
+     "directed_by",
+     "release_year"
+    ],
+    "prob": 0.951431188797265,
+    "score": 0.9337100914251093,
+    "margin": -0.03544219474431132,
+    "sources": [
+     "astar",
+     "mcts"
+    ],
+    "n_paths": 3,
+    "n_endpoints": 2,
+    "example_path": [
+     "The Grand Seduction",
+     "Ken Scott",
+     "Delivery Man",
+     "2013"
+    ],
+    "evidence": [
+     "(The Grand Seduction, written_by, Ken Scott)",
+     "(Ken Scott, directed_by, Delivery Man)",
+     "(Delivery Man, release_year, 2013)"
+    ],
+    "guide_probs": [
+     0.9704078380609718,
+     0.11976091305394826,
+     0.49678449716178513
+    ]
+   },
+   {
+    "relseq": [
+     "written_by",
+     "written_by",
+     "written_by"
+    ],
+    "prob": 0.05468146209356808,
+    "score": -0.41141449863043605,
+    "margin": -0.9321919214480082,
+    "sources": [
+     "astar"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "The Grand Seduction",
+     "Ken Scott",
+     "Starbuck",
+     "Martin Petit"
+    ],
+    "evidence": [
+     "(The Grand Seduction, written_by, Ken Scott)",
+     "(Ken Scott, written_by, Starbuck)",
+     "(Starbuck, written_by, Martin Petit)"
+    ],
+    "guide_probs": [
+     0.9704078380609718,
+     0.3907517141639662,
+     0.3786094181828337
+    ]
+   },
+   {
+    "relseq": [
+     "written_by",
+     "written_by",
+     "in_language"
+    ],
+    "prob": 0.021357266068812428,
+    "score": -0.4614007926675695,
+    "margin": -0.9655161174727639,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "The Grand Seduction",
+     "Ken Scott",
+     "Seducing Doctor Lewis",
+     "French"
+    ],
+    "evidence": [
+     "(The Grand Seduction, written_by, Ken Scott)",
+     "(Ken Scott, written_by, Seducing Doctor Lewis)",
+     "(Seducing Doctor Lewis, in_language, French)"
+    ],
+    "guide_probs": [
+     0.9704078380609718,
+     0.3907517141639662,
+     0.025696774769972758
+    ]
+   },
+   {
+    "relseq": [
+     "written_by",
+     "directed_by",
+     "written_by"
+    ],
+    "prob": 0.008646970150019816,
+    "score": -0.46274513917360277,
+    "margin": -0.9427842186472452,
+    "sources": [
+     "astar",
+     "mcts"
+    ],
+    "n_paths": 3,
+    "n_endpoints": 5,
+    "example_path": [
+     "The Grand Seduction",
+     "Ken Scott",
+     "Starbuck",
+     "Martin Petit"
+    ],
+    "evidence": [
+     "(The Grand Seduction, written_by, Ken Scott)",
+     "(Ken Scott, directed_by, Starbuck)",
+     "(Starbuck, written_by, Martin Petit)"
+    ],
+    "guide_probs": [
+     0.9704078380609718,
+     0.11976091305394826,
+     0.3786094181828337
+    ]
+   }
+  ]
+ },
+ "guide_failure_recovered": {
+  "qid": 9854,
+  "question": "when the films were released by [Don't Move] actors released",
+  "topic": "Don't Move",
+  "gold": [
+   "1943",
+   "1983",
+   "1995",
+   "1997",
+   "1998",
+   "2000",
+   "2001",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2013"
+  ],
+  "n_gold": 15,
+  "truth_pattern": [
+   "starred_actors",
+   "starred_actors",
+   "release_year"
+  ],
+  "lexical_top1": [
+   "starred_actors",
+   "starred_actors",
+   "release_year"
+  ],
+  "joint_top1": [
+   "starred_actors",
+   "starred_actors",
+   "release_year"
+  ],
+  "predicted": [
+   "1943",
+   "1983",
+   "1995",
+   "1997",
+   "1998",
+   "2000",
+   "2001",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2013"
+  ],
+  "n_pred": 15,
+  "f1": 1.0,
+  "tau": 0.05,
+  "candidates": [
+   {
+    "relseq": [
+     "starred_actors",
+     "starred_actors",
+     "release_year"
+    ],
+    "prob": 0.9669360123816072,
+    "score": 1.431941263869585,
+    "margin": 0.9300105029759558,
+    "sources": [
+     "astar",
+     "mcts"
+    ],
+    "n_paths": 3,
+    "n_endpoints": 15,
+    "example_path": [
+     "Don't Move",
+     "Sergio Castellitto",
+     "The Star Maker",
+     "1995"
+    ],
+    "evidence": [
+     "(Don't Move, starred_actors, Sergio Castellitto)",
+     "(Sergio Castellitto, starred_actors, The Star Maker)",
+     "(The Star Maker, release_year, 1995)"
+    ],
+    "guide_probs": [
+     0.4309024321734364,
+     0.3647265297452242,
+     0.20868187507532776
+    ]
+   },
+   {
+    "relseq": [
+     "written_by",
+     "directed_by",
+     "written_by"
+    ],
+    "prob": 0.10267758259392344,
+    "score": 0.10586095438322451,
+    "margin": 0.0063667435786021465,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "Don't Move",
+     "Sergio Castellitto",
+     "Twice Born",
+     "Margaret Mazzantini"
+    ],
+    "evidence": [
+     "(Don't Move, written_by, Sergio Castellitto)",
+     "(Sergio Castellitto, directed_by, Twice Born)",
+     "(Twice Born, written_by, Margaret Mazzantini)"
+    ],
+    "guide_probs": [
+     0.25824865506976863,
+     0.33900897463550345,
+     0.16805929472630485
+    ]
+   },
+   {
+    "relseq": [
+     "directed_by",
+     "directed_by",
+     "written_by"
+    ],
+    "prob": 0.0963108390153213,
+    "score": 0.09312746722602022,
+    "margin": -0.0063667435786021465,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "Don't Move",
+     "Sergio Castellitto",
+     "Twice Born",
+     "Margaret Mazzantini"
+    ],
+    "evidence": [
+     "(Don't Move, directed_by, Sergio Castellitto)",
+     "(Sergio Castellitto, directed_by, Twice Born)",
+     "(Twice Born, written_by, Margaret Mazzantini)"
+    ],
+    "guide_probs": [
+     0.3098888738983608,
+     0.33900897463550345,
+     0.16805929472630485
+    ]
+   },
+   {
+    "relseq": [
+     "starred_actors",
+     "directed_by",
+     "written_by"
+    ],
+    "prob": 0.09325774248442116,
+    "score": 0.08854782242967002,
+    "margin": -0.009419840109502281,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "Don't Move",
+     "Sergio Castellitto",
+     "Twice Born",
+     "Margaret Mazzantini"
+    ],
+    "evidence": [
+     "(Don't Move, starred_actors, Sergio Castellitto)",
+     "(Sergio Castellitto, directed_by, Twice Born)",
+     "(Twice Born, written_by, Margaret Mazzantini)"
+    ],
+    "guide_probs": [
+     0.4309024321734364,
+     0.33900897463550345,
+     0.16805929472630485
+    ]
+   },
+   {
+    "relseq": [
+     "directed_by",
+     "written_by",
+     "written_by"
+    ],
+    "prob": 0.04139863940060318,
+    "score": 0.013942539593244117,
+    "margin": -0.05491219961471812,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "Don't Move",
+     "Sergio Castellitto",
+     "Twice Born",
+     "Margaret Mazzantini"
+    ],
+    "evidence": [
+     "(Don't Move, directed_by, Sergio Castellitto)",
+     "(Sergio Castellitto, written_by, Twice Born)",
+     "(Twice Born, written_by, Margaret Mazzantini)"
+    ],
+    "guide_probs": [
+     0.3098888738983608,
+     0.26228488518417814,
+     0.16805929472630485
+    ]
+   }
+  ]
+ },
+ "failure": {
+  "qid": 12549,
+  "question": "where the films led by the director of the [The Reluctant Fundamentalist] release",
+  "topic": "The Reluctant Fundamentalist",
+  "gold": [
+   "1988",
+   "1991",
+   "1995",
+   "2001",
+   "2002",
+   "2004",
+   "2006",
+   "2009"
+  ],
+  "n_gold": 8,
+  "truth_pattern": [
+   "directed_by",
+   "directed_by",
+   "release_year"
+  ],
+  "lexical_top1": [
+   "release_year",
+   "release_year",
+   "directed_by"
+  ],
+  "joint_top1": [
+   "directed_by",
+   "release_year",
+   "directed_by"
+  ],
+  "predicted": [
+   "Andy Tennant",
+   "Anthony Russo",
+   "Davis Guggenheim",
+   "Donald Petrie",
+   "Garry Marshall",
+   "Gary Winick",
+   "Howard Deutch",
+   "Joe Russo",
+   "Luke Greenfield",
+   "Michael Winterbottom",
+   "Morgan J. Freeman",
+   "Nicole Kassell",
+   "Zach Braff"
+  ],
+  "n_pred": 13,
+  "f1": 0.0,
+  "tau": 0.05,
+  "candidates": [
+   {
+    "relseq": [
+     "starred_actors",
+     "starred_actors",
+     "directed_by"
+    ],
+    "prob": 0.758973453683279,
+    "score": 1.1230759280678293,
+    "margin": 0.7282049487691008,
+    "sources": [
+     "astar",
+     "mcts"
+    ],
+    "n_paths": 2,
+    "n_endpoints": 13,
+    "example_path": [
+     "The Reluctant Fundamentalist",
+     "Riz Ahmed",
+     "Trishna",
+     "Michael Winterbottom"
+    ],
+    "evidence": [
+     "(The Reluctant Fundamentalist, starred_actors, Riz Ahmed)",
+     "(Riz Ahmed, starred_actors, Trishna)",
+     "(Trishna, directed_by, Michael Winterbottom)"
+    ],
+    "guide_probs": [
+     0.34758488332620885,
+     0.17037657506868772,
+     0.9248361731801016
+    ]
+   },
+   {
+    "relseq": [
+     "release_year",
+     "written_by",
+     "directed_by"
+    ],
+    "prob": 0.7640814072852833,
+    "score": 1.0495307706771664,
+    "margin": 0.570898726783766,
+    "sources": [
+     "ga"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 11,
+    "example_path": [
+     "The Reluctant Fundamentalist",
+     "2012",
+     "Roland Emmerich",
+     "Godzilla"
+    ],
+    "evidence": [
+     "(The Reluctant Fundamentalist, release_year, 2012)",
+     "(2012, written_by, Roland Emmerich)",
+     "(Roland Emmerich, directed_by, Godzilla)"
+    ],
+    "guide_probs": [
+     0.012158649057900974,
+     0.1249174820902279,
+     0.9248361731801016
+    ]
+   },
+   {
+    "relseq": [
+     "directed_by",
+     "written_by",
+     "release_year"
+    ],
+    "prob": 0.04909965099857703,
+    "score": 0.06325264276759174,
+    "margin": 0.028305983538029406,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "The Reluctant Fundamentalist",
+     "Mira Nair",
+     "Salaam Bombay!",
+     "1988"
+    ],
+    "evidence": [
+     "(The Reluctant Fundamentalist, directed_by, Mira Nair)",
+     "(Mira Nair, written_by, Salaam Bombay!)",
+     "(Salaam Bombay!, release_year, 1988)"
+    ],
+    "guide_probs": [
+     0.4312963850524686,
+     0.1249174820902279,
+     0.03164789891756108
+    ]
+   },
+   {
+    "relseq": [
+     "directed_by",
+     "directed_by",
+     "has_genre"
+    ],
+    "prob": 0.0190846709457421,
+    "score": 0.0226907216557778,
+    "margin": 0.007212101420071398,
+    "sources": [
+     "astar"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 3,
+    "example_path": [
+     "The Reluctant Fundamentalist",
+     "Mira Nair",
+     "The Perez Family",
+     "Comedy"
+    ],
+    "evidence": [
+     "(The Reluctant Fundamentalist, directed_by, Mira Nair)",
+     "(Mira Nair, directed_by, The Perez Family)",
+     "(The Perez Family, has_genre, Comedy)"
+    ],
+    "guide_probs": [
+     0.4312963850524686,
+     0.27415633535066086,
+     0.013342826502461248
+    ]
+   },
+   {
+    "relseq": [
+     "directed_by",
+     "written_by",
+     "in_language"
+    ],
+    "prob": 0.020793667460547623,
+    "score": 0.00664067569153292,
+    "margin": -0.028305983538029406,
+    "sources": [
+     "mcts"
+    ],
+    "n_paths": 1,
+    "n_endpoints": 1,
+    "example_path": [
+     "The Reluctant Fundamentalist",
+     "Mira Nair",
+     "Salaam Bombay!",
+     "Hindi"
+    ],
+    "evidence": [
+     "(The Reluctant Fundamentalist, directed_by, Mira Nair)",
+     "(Mira Nair, written_by, Salaam Bombay!)",
+     "(Salaam Bombay!, in_language, Hindi)"
+    ],
+    "guide_probs": [
+     0.4312963850524686,
+     0.1249174820902279,
+     0.00881029305703473
+    ]
+   }
+  ]
+ }
+}

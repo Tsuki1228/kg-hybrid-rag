@@ -1,0 +1,21 @@
+{
+ "kg": {
+  "triples": 133582,
+  "entities": 43234,
+  "relations": 9
+ },
+ "n_main": 500,
+ "prior_questions": 498,
+ "joint_prior": {
+  "pos_weight": 0.8,
+  "trans_weight": 0.8
+ },
+ "budget": 120,
+ "sets": {
+  "vanilla_2hop": 500,
+  "vanilla_3hop": 499,
+  "ntm_2hop": 500,
+  "ntm_3hop": 499
+ },
+ "dev": 50
+}
