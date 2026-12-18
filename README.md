@@ -71,6 +71,8 @@ pip install -e .                         # 以可编辑方式安装 kgrag，注�
 
 # 0) 一键演示（录屏用）：[1/3] 命令行推理 → [2/3] 启动 Web 并自动打开浏览器 → 回车 → [3/3] 单元测试
 python scripts/demo.py --play
+# Windows 下若 `python` 指向微软商店占位程序（敲命令没反应），直接运行 demo.bat（会自动寻找本机 Python）
+demo.bat
 
 # 1) 命令行演示（问题中用 [实体] 标注主题实体）
 python -m kgrag.cli --question "who directed the movies starred by [John Krasinski]" --hops 2
