@@ -106,6 +106,7 @@ def main() -> None:
     ap.add_argument("--play", action="store_true", help="一条命令按顺序演示：CLI → Web → 单元测试")
     ap.add_argument("--port", type=int, default=7860)
     ap.add_argument("--no-browser", action="store_true", help="不自动打开浏览器")
+    ap.add_argument("--wait", action="store_true", help="开始前先等待回车（方便先打开录屏）")
     args = ap.parse_args()
     try:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -117,6 +118,19 @@ def main() -> None:
     srv = None
     try:
         if args.play:
+            if args.wait:
+                print()
+                print("=" * 62)
+                print("  HybridKGQA 录屏终端")
+                print("=" * 62)
+                print("  1) 先按 Win+Alt+R 开始录屏（再按一次停止）")
+                print("  2) 准备好后，在本窗口按回车开始演示：")
+                print("     命令行推理 → 自动打开浏览器做 Web 演示 → 单元测试")
+                print()
+                try:
+                    input("按回车开始 …")
+                except EOFError:
+                    pass
             if sys.stdout.isatty():
                 os.system("cls" if sys.platform == "win32" else "clear")
 
