@@ -61,7 +61,7 @@ kg-hybrid-rag/
 └── data/                MetaQA 数据（已随仓库提供，见 .gitignore 说明）
 ```
 
-> 说明：`data/` 已加入 `.gitignore`，不随仓库提交（约 73 MB）。克隆仓库后先运行 `python scripts/download_metaqa.py` 获取 MetaQA（kb.txt、2/3-hop vanilla 与 NTM 测试集、dev 集及 qtype 文件）；本机工作区中的 `data/MetaQA` 已就绪，可直接运行。
+> 说明：`data/` 已加入 `.gitignore`，不随仓库提交（约 73 MB）。克隆仓库后先运行 `python scripts/download_metaqa.py` 获取 MetaQA（kb.txt、2/3-hop vanilla 与 NTM 测试集、dev 集及 qtype 文件），再运行后续命令。
 
 ## 2. 快速开始
 
@@ -71,6 +71,9 @@ pip install -r requirements.txt          # numpy（绘图再加 matplotlib）
 # 1) 命令行演示（问题中用 [实体] 标注主题实体）
 python -m kgrag.cli --question "who directed the movies starred by [John Krasinski]" --hops 2
 python -m kgrag.cli --question "the films that share actors with the film [Creepshow] were in which languages" --hops 3
+
+# 首次使用先下载数据（约 44 MB 压缩包，解压出 73 MB 数据）
+python scripts/download_metaqa.py --out data/MetaQA
 
 # 2) Web 演示（前端 + 后台，默认 http://127.0.0.1:7860）
 python app/server.py --port 7860
