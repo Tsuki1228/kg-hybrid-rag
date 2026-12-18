@@ -69,6 +69,9 @@ kg-hybrid-rag/
 pip install -r requirements.txt          # numpy（绘图再加 matplotlib）
 pip install -e .                         # 以可编辑方式安装 kgrag，注册 python -m kgrag.cli 与 hybridkgqa 命令
 
+# 0) 一键演示（录屏用）：[1/3] 命令行推理 → [2/3] 启动 Web 并自动打开浏览器 → 回车 → [3/3] 单元测试
+python scripts/demo.py --play
+
 # 1) 命令行演示（问题中用 [实体] 标注主题实体）
 python -m kgrag.cli --question "who directed the movies starred by [John Krasinski]" --hops 2
 python -m kgrag.cli --question "the films that share actors with the film [Creepshow] were in which languages" --hops 3
