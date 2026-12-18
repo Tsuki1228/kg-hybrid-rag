@@ -67,6 +67,7 @@ kg-hybrid-rag/
 
 ```bash
 pip install -r requirements.txt          # numpy（绘图再加 matplotlib）
+pip install -e .                         # 以可编辑方式安装 kgrag，注册 python -m kgrag.cli 与 hybridkgqa 命令
 
 # 1) 命令行演示（问题中用 [实体] 标注主题实体）
 python -m kgrag.cli --question "who directed the movies starred by [John Krasinski]" --hops 2
